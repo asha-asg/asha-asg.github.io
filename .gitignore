@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python & temporary build files
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.tmp
